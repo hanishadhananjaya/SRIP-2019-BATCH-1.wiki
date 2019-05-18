@@ -1,5 +1,4 @@
 Welcome to the SRIP-2019-BATCH-1 wiki!
-# SRIP WEEKLY REPORT-1
 Student Name: Hanisha Dhananjaya
 Mentor Name : Miss Sadhana, Mr. Aditya
 Week of Internship : 1
